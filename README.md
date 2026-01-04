@@ -148,6 +148,9 @@ Interactive slicers: Filter by week, service, department, and staff role
 
 <img width="1223" height="675" alt="Screenshot (386)" src="https://github.com/user-attachments/assets/8db1f822-07a6-4967-aa27-5be3b0b96aa3" />
 
+<img width="1253" height="688" alt="Screenshot (387)" src="https://github.com/user-attachments/assets/bea1bed8-143f-4331-a763-94634510c0d6" />
+
+
 ## 🚀 Conclusion
 
 This project demonstrates how Power BI can transform hospital operations data into actionable insights, enabling administrators to:
