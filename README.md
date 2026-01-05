@@ -52,11 +52,14 @@ This project leverages hospital operational data to uncover insights on patient 
 ---
 
 ## 🌐 Data Sources
-Dataset	Columns	Description
-services_weekly.csv	Service, Week, Patients_Requested, Patients_Admitted, Patients_Refused, Beds_Available, Satisfaction_Score	Weekly summary of service demand, admissions, refusals, capacity, and patient satisfaction
-staff.csv	Staff_ID, Name, Role, Department, Employment_Status	Staff demographic and role information
-staff_schedule.csv	Staff_ID, Date, Scheduled, Present	Daily staff schedule and attendance tracking
-patients.csv	Patient_ID, Age, Gender, Service_Received, Admission_Date, Discharge_Date, Satisfaction_Score	Patient-level data for service usage and satisfaction tracking
+
+| Dataset               | Columns                                                                 | Description                                                                 |
+|-----------------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| services_weekly.csv   | Service, Week, Patients_Requested, Patients_Admitted, Patients_Refused, Beds_Available, Satisfaction_Score | Weekly summary of service demand, admissions, refusals, capacity, and patient satisfaction |
+| staff.csv             | Staff_ID, Name, Role, Department, Employment_Status                     | Staff demographic and role information                                      |
+| staff_schedule.csv    | Staff_ID, Date, Scheduled, Present                                      | Daily staff schedule and attendance tracking                                |
+| patients.csv          | Patient_ID, Age, Gender, Service_Received, Admission_Date, Discharge_Date, Satisfaction_Score | Patient-level data for service usage and satisfaction tracking              |
+
 
 ---
 ## 🛠 Tools Used
